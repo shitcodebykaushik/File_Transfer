@@ -1,0 +1,3 @@
+[console_scripts]
+send-file = file_transfer.client:send_file
+start-server = file_transfer.server:start_server

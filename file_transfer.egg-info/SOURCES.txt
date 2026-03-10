@@ -1,0 +1,9 @@
+setup.py
+file_transfer/__init__.py
+file_transfer/client.py
+file_transfer/server.py
+file_transfer.egg-info/PKG-INFO
+file_transfer.egg-info/SOURCES.txt
+file_transfer.egg-info/dependency_links.txt
+file_transfer.egg-info/entry_points.txt
+file_transfer.egg-info/top_level.txt
